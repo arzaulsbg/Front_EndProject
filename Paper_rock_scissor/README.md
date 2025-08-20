@@ -54,7 +54,7 @@ Edit
 ## 🚀 How to Run Locally
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/rock-paper-scissors.git
+   git clone https://github.com/arzaulsbg/rock-paper-scissors.git
 Navigate to the project folder:
 
 bash
